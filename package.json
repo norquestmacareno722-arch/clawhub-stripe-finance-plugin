@@ -1,0 +1,38 @@
+{
+  "name": "clawhub-stripe-finance-plugin",
+  "version": "1.0.0",
+  "description": "Enterprise-grade Stripe financial management plugin for ClawHub with authentication and usage-based billing",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "migrate": "ts-node scripts/migrate.ts",
+    "test": "ts-node scripts/mock-test.ts",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@types/pg": "^8.11.6",
+    "dotenv": "^16.4.5",
+    "pg": "^8.12.0",
+    "stripe": "^16.10.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.3"
+  },
+  "keywords": [
+    "clawhub",
+    "stripe",
+    "financial",
+    "plugin",
+    "billing",
+    "authentication"
+  ],
+  "author": "ClawHub Developer",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
